@@ -5,4 +5,4 @@ Welcome to the HallPassProj wiki!
 
 2. Setup server:
         It is possible to use the built-in web server of PHP just issue the command 'php -S <public IP>:8080 -t <path the src dir>' then it should be running!
-This uses insecure cookies to store phid info to recall a returning user which Firefox does not Safari is untested and Chrome works, other browsers are being tested. 
+The dependencies that are needed are listed in the dependencies file. install these packages using your distro's package manager.
