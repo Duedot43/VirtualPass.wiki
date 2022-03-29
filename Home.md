@@ -32,7 +32,7 @@ This file is located behind the src (the src dir is designed to act as the websi
 &nbsp; enable_insecure_general_logs=0<br>
 &nbsp; to<br>
 &nbsp; enable_insecure_general_logs=1<br>
-&nbsp; This will generate log/inout.log accessable via a button in the admin portal also accessable to anyone.<br>
+&nbsp; This will generate log/inout.log, accessable via a button in the admin portal also accessable to anyone.<br>
 <br>
 &nbsp; If you're having trouble with the server not setting your domain name correctly change this config option:<br>
 &nbsp; from<br>
