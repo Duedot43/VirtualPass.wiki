@@ -180,3 +180,11 @@ If the **fname** value is not set/alphibatical or the **lname** variable is not 
 ### Authentication failed
 If user authentication is not supplied or is incorrect the program will return:<br>
 `{`<br>`"success":0,`<br>`"reason":"auth_fail"`<br>`}`<br>
+# Remove user API
+This API removes users from the system<br>
+### Required options
+**user**<br>
+The **user** variable specifies the users unique ID to remove **must be a numerical value** for example `20938246711790521504197692483318503506801729846915188773483876962989692966780929118506416100897401824340948501375388151940854879303571`<br>
+## Example requests
+### Remove a user
+`
