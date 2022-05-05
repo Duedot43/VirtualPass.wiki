@@ -106,7 +106,7 @@ If user authentication is not supplied or is incorrect the program will return:<
 ### Format missing
 If the format tag is missing then the program will return:<br>
 `{`<br>`"success":0,`<br>`"reason":"format_missing"`<br>`}`<br>
-# Room API
+# Add room API
 This API sets room values<br>
 ### Required options:
 **id**<br>
@@ -136,6 +136,47 @@ If the `mass.json` file is non existant this can be overridden by the **override
 ### Room exists
 If the room ID specified in the **id** variable already exists in mass.json this can be overridden by the **override** variable.<br>
 `{`<br>`"success":0,`<br>`"reason":"room_exists"`<br>`}`<br>
+### Authentication failed
+If user authentication is not supplied or is incorrect the program will return:<br>
+`{`<br>`"success":0,`<br>`"reason":"auth_fail"`<br>`}`<br>
+# Add user API
+This API makes user's files.<br>
+### Required options
+**fname**<br>
+The **fname** variable sets the user's first name **must be A-Z a-z** for example: `Duedot`<br>
+**lname**<br>
+The **lname** variable sets the user's last name **must be A-Z a-z** for example: `Syntax`<br>
+**id**<br>
+The **id** variable sets the user's ID **must be numeric** for example: `267143`<br>
+**email**<br>
+The **email** variable sets the user's email **must be in email format** for example: `Duedot43@syntax.com`<br>
+## Example requests
+### Make a user
+`curl -u api:api "https://DOMAIN/api/mk_user.php?fname=Duedot&lname=Syntax&id=267143&email=Duedot43@syntax.com"`<br>
+Upon success, the program will make a file with a randomly generated ID in `/registered_phid/`<br>
+It will output a success code along with the unique user ID it generated<br>
+`{`<br>`"user_id":"20938246711790521504197692483318503506801729846915188773483876962989692966780929118506416100897401824340948501375388151940854879303571",`<br>`"success":1`<br>`}`<br><br>
+The contents of this file will be, accounting the link provided above:<br>
+`[usrinfo]`<br>
+`first_name=Duedot`<br>
+`last_name=Syntax`<br>
+`student_id=267143`<br>
+`student_email=Duedot43@syntax.com`<br>
+`student_activity=Arrived`<br>
+`[srvinfo]`<br>
+`dayofmonth_gon=`<br>
+`hour_gon=`<br>
+`minute_gon=`<br>
+`dayofmonth_arv=`<br>
+`hour_arv=`<br>
+`minute_arv=`<br>
+`[room]`<br>
+<br>
+## Error codes
+Error codes are formatted in JSON<br>
+### Info invalid
+If the **fname** value is not set/alphibatical or the **lname** variable is not set/alphibatical or the **id** variable is not set/numerical or the **email** variable is not set/a valid email<br>
+`{`<br>`"success":0,`<br>`"reason":"info_invalid"`<br>`}`<br>
 ### Authentication failed
 If user authentication is not supplied or is incorrect the program will return:<br>
 `{`<br>`"success":0,`<br>`"reason":"auth_fail"`<br>`}`<br>
