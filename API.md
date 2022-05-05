@@ -211,7 +211,7 @@ This API removes room's.<br>
 ### Required options
 **room**<br>
 The **room** variable specifies what room ID ro remove **must be numerical** for example `73765503`<br>
-# Example requests
+## Example requests
 `curl -u api:api "https://DOAMIN/api/rm_room.php?room=73765503"`<br>
 This will remove the room with the id `73765503` and also remove the variable in mass.json<br>
 Note user ini files with this **room** ID will not be removed<br>
