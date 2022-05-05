@@ -92,7 +92,7 @@ The **format** variable can either be `JSON` to produce a JSON formatted output 
 ### JSON output
 `curl -u api:api "https://DOMAIN/api/mk_url.php?format=json"`<br><br>
 Will produce URL information formatted in JSON it will look something like this:<br><br>
-`{`<br>`"raw_url":"https:\/\/localhost\/stupid.php?page=1169487527",`<br>`"room_id":1169487527,`<br>`"domain":"localhost"`<br>`}`<br>
+`{`<br>`"raw_url":"https:\/\/localhost\/stupid.php?page=1169487527",`<br>`"room_id":1169487527,`<br>`"domain":"localhost"`<br>`"success":0`<br>`}`<br>
 
 ### Raw output
 `curl -u api:api "https://DOMAIN/api/mk_url.php?format=raw"`<br><br>
@@ -187,4 +187,22 @@ This API removes users from the system<br>
 The **user** variable specifies the users unique ID to remove **must be a numerical value** for example `20938246711790521504197692483318503506801729846915188773483876962989692966780929118506416100897401824340948501375388151940854879303571`<br>
 ## Example requests
 ### Remove a user
-`
+`curl -u api:api https://DOMAIN/api/rm_user.php?user=20938246711790521504197692483318503506801729846915188773483876962989692966780929118506416100897401824340948501375388151940854879303571`<br>
+This moves the usees ini file to `/human_info/`**user**/`archived_ini`<br>
+Then it moved the user from mass.json['user] to mass.json['removed'] so it can be marked as a deleted user for other parts of the API to remove.<br>
+Upon success the program will return<br>
+`{`<br>`"success":1,`<br>`"reason":""`<br>`}`<br>
+## Error codes
+Error codes are formatted in JSON<br>
+### Invalid user
+If the **user** variable is not set/numerical<br>
+`{`<br>`"success":0,`<br>`"reason":"invalid_user"`<br>`}`<br>
+### No mass
+If the `mass.json` file is non existant..<br>
+`{`<br>`"success":0,`<br>`"reason":"no_mass"`<br>`}`<br>
+### No user
+If the user is not defined in mass.json<br>
+`{`<br>`"success":0,`<br>`"reason":"no_user"`<br>`}`<br>
+### Authentication failed
+If user authentication is not supplied or is incorrect the program will return:<br>
+`{`<br>`"success":0,`<br>`"reason":"auth_fail"`<br>`}`<br>
