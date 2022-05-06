@@ -38,7 +38,7 @@ If the **user** variable is not set/numerical<br> Or the **section** variable do
 ### No mass
 If the `mass.json` file is non existant<br>
 `{`<br>`"success":0,`<br>`"reason":"no_mass"`<br>`}`<br>
-### No room
+### No user
 If the **user** is not defined in mass.json<br>
 `{`<br>`"success":0,`<br>`"reason":"no_room"`<br>`}`<br>
 ### Authentication failed
