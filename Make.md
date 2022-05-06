@@ -7,7 +7,7 @@ The **format** variable can either be `JSON` to produce a JSON formatted output 
 ### JSON output
 `curl -u api:api "https://DOMAIN/api/mk_url.php?format=json"`<br><br>
 Will produce URL information formatted in JSON it will look something like this:<br><br>
-`{`<br>`"raw_url":"https:\/\/localhost\/stupid.php?page=1169487527",`<br>`"room_id":1169487527,`<br>`"domain":"localhost"`<br>`"success":0`<br>`}`<br>
+`{`<br>`"raw_url":"https:\/\/localhost\/stupid.php?page=1169487527",`<br>`"room_id":1169487527,`<br>`"domain":"localhost"`<br>`"success":1`<br>`}`<br>
 
 ### Raw output
 `curl -u api:api "https://DOMAIN/api/mk_url.php?format=raw"`<br><br>
