@@ -43,7 +43,7 @@ If the **room** variable is not set/numerical<br>
 ### No mass
 If the `mass.json` file is non existant<br>
 `{`<br>`"success":0,`<br>`"reason":"no_mass"`<br>`}`<br>
-### No room
+### No user
 If the **room** is not defined in mass.json<br>
 `{`<br>`"success":0,`<br>`"reason":"no_room"`<br>`}`<br>
 ### Authentication failed
