@@ -113,7 +113,7 @@ Key: Words in *italics* are variables that you need to fill in for example *KEY*
 
 ***
 
-### invalid_json
+### invalid_email
 
 <details>
 
