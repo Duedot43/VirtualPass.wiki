@@ -30,6 +30,8 @@ Key: Words in *italics* are variables that you need to fill in for example *KEY*
 ```
 </details>
 
+***
+
 ### invalid_key
 
 <details>
@@ -43,6 +45,8 @@ Key: Words in *italics* are variables that you need to fill in for example *KEY*
 }
 ```
 </details>
+
+***
 
 
 ### too_many_requests
@@ -59,6 +63,89 @@ Key: Words in *italics* are variables that you need to fill in for example *KEY*
 ```
 </details>
 
+***
+
+### corrupt_key
+
+<details>
+
+**Reason**: The user associated with your API key does not exist.<br>
+``` json
+{
+    "success": 0,
+    "reason": "corrupt_key",
+    "human_reason": "The user listed in your API key does not exist please contact a system administrator"
+}
+```
+</details>
+
+***
+
+### no_access
+
+<details>
+
+**Reason**: You do not have access to this method<br>
+``` json
+{
+    "success": 0,
+    "reason": "no_access",
+    "human_reason": "You do not have access to this method"
+}
+```
+</details>
+
+***
+
+### invalid_json
+
+<details>
+
+**Reason**: The JSON you sent in the POST request was invalid<br>
+``` json
+{
+    "success": 0,
+    "reason": "invalid_json",
+    "human_reason": "The JSON you sent is invalid"
+}
+```
+</details>
+
+***
+
+### invalid_json
+
+<details>
+
+**Reason**: The email you send in the JSON data was invalid<br>
+``` json
+{
+    "success": 0,
+    "reason": "invalid_email",
+    "human_reason": "The email you sent is invalid"
+}
+```
+</details>
+
+***
+
+### sql_error
+
+<details>
+
+**Reason**: There was an internal error in the SQL database<br>
+``` json
+{
+    "success": 0,
+    "reason": "sql_error",
+    "human_reason": "There was an error updating your user info"
+}
+```
+</details>
+
+***
+
+#TODO: Add success codes
 ***
 ## GET request
 ***
@@ -134,4 +221,7 @@ Level 2 and 3 API Keys can view all users.<br><br>
 ## PUT and PATCH
 ***
 ### Level 0 API key
+**NO ACCESS**<br><br>
+***
+### Level 1 API key
 
